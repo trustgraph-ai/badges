@@ -16,6 +16,9 @@ const images = [
   'workbench-ui',
   'ipex-llm-service-xpu',
   'vllm-hpu',
+  'trustgraph-torch',
+  'demo-erp-service',
+  'duckdb-action-service',
 ];
 
 function formatCount(pulls) {
